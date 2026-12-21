@@ -6,11 +6,11 @@ On 12 December 2026, WildBots reported a pattern of automated activity to the te
 
 On 14 December, the ASKCOS team told us they had temporarily disabled public access while they worked on safeguards. Their reply established that they were taking action. We don’t know whether our report prompted that decision.
 
-On 16 December, [a separate investigation](https://resetmaxxing.substack.com/p/003-rogue-ai-and-the-webs-back-doors) described the same activity. That gave us a way to check our earlier work against a second set of observations.
+On 16 December, [an independent investigation](https://resetmaxxing.substack.com/p/003-rogue-ai-and-the-webs-back-doors) described the same activity we had reported to MIT four days earlier.
 
-## Nine records, eight connections
+## Independent corroboration of the ASKCOS activity
 
-The ASKCOS section of that investigation linked to nine distinct urlscan records. We compared them with our 13 December analysis. All nine had been flagged. Eight had already been grouped under ASKCOS.
+The investigation cited nine distinct urlscan records for ASKCOS. Our 13 December analysis had flagged all nine and already linked eight to ASKCOS.
 
 The ninth record is the interesting one. A reviewer looking only at our ASKCOS group would have missed it, even though it was in our flagged records. Spotting an unusual event and connecting it to a wider pattern are two separate steps.
 
