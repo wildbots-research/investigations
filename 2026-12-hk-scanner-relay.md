@@ -31,7 +31,6 @@ The command-injection attempts asked the gateway to look up an a1iyun.icu name. 
 The evidence points to an AI coding tool running on a schedule.
 
 * It started like clockwork. On 17, 18 and 19 December the first scans arrived at 07:01:22, 07:01:21 and 07:01:24 Hong Kong time. On the first three days they stopped at about 23:00.
-* It could work through the night too. Against a technology company in mainland China, scans kept arriving between midnight and 06:00.
 * The code is machine-made. We decoded 234 of the operator’s scripts. Their label numbers rose from 105 to 2,292 in three days. 58 submissions came less than 20 seconds apart, almost always with a changed script. Nobody writes code that fast by hand.
 * The code reads like an AI’s. Each version reworked the one before it, and 55 were near-complete rewrites. The scripts run tidy experiments, with control requests labelled warm, selftest, ctl and base alongside the real attempts labelled expr, oob and ARMED.
 
@@ -39,7 +38,9 @@ A skilled attacker with a template generator could produce some of this. Somebod
 
 ## Hong Kong was not the only target
 
-Scripts with the same labelling style and the same callback domain, a1iyun.icu, were also probing a technology company in mainland China. As in Hong Kong, the scan records show no sign that any attempt succeeded.
+Scripts with a similar style of numbered labels were also probing systems that belong to a company in mainland China. We checked 1,195 of those scans and found the same callback domain, a1iyun.icu, in eight. The scans may share a tool or a sender. We can’t tell which.
+
+These scans also ran between midnight and 06:00 Hong Kong time on three nights, when the Hong Kong scans had stopped. The scan records show no sign that any attempt succeeded.
 
 We are not naming the company. We reported the activity to China’s national CERT (CNCERT/CC) on 21 December.
 
@@ -59,6 +60,6 @@ A second bundle covers the mainland China activity. Its SHA-256 is `2d92599443cb
 
 The bundles stay private. Researchers and journalists can request them at hello@wildbots.dev.
 
-Updated on 24 December 2026 after we checked more scans.
+Updated on 24 December 2026 after we checked more scans. We also corrected the section about the company in mainland China. An earlier version made the link to the Hong Kong scans sound stronger than our evidence.
 
 [WildBots research note](https://wildbots.dev/investigations/hk-scanner-relay/)
