@@ -30,6 +30,22 @@ The records we have so far were timestamped on 24 December 2026 (UTC), so we can
 
 A public scanner is built to open links from strangers. It visits from its own address and it saves what it saw, so the operator can come back later and read the result.
 
+## Common questions about ARTEX
+
+### Is ARTEX malware?
+
+ARTEX is a penetration testing tool, and testers can use it with permission. Attackers use it too, so finding it in your logs doesn't tell you which one you're looking at. Ask whoever runs your security tests first. If nobody approved it, treat it as an attack.
+
+### Who made ARTEX?
+
+A GitHub user called Autumn-27 published it in July 2026. The original code was taken down in October, but other people had already copied it and those copies are still online. In November the Chinese security company ThreatBook (微步在线) said it owns ARTEX. That doesn't mean ThreatBook is behind any of these scans.
+
+### How do I know if ARTEX scanned my website?
+
+Search your web server logs for the user agents `artex-enrich` and `norma`. Microsoft lists both as ARTEX defaults. The person running it can change them, so finding nothing doesn't mean you're clear. Microsoft also suggests looking for one address that asks for 100 or more different paths and gets 50 or more errors within a minute.
+
+If ARTEX came through a public URL scanner, your logs may only show the scanner. Search the scanner's public records for your hostname as well.
+
 ## What to check on your own site
 
 - Look for scanner visits to login pages, APIs and staging sites. A normal link check has little reason to go there.
