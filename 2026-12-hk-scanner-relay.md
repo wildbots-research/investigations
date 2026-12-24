@@ -1,0 +1,64 @@
+# Someone tried to hack Hong Kong’s monetary authority for four days. The attacks came from Cloudflare.
+
+Between 16 and 19 December 2026, someone used Cloudflare’s free URL Scanner as a relay to probe two Hong Kong government systems. The scanner’s own browser loaded the pages and sent the requests, so the targets would have logged Cloudflare’s address, not the sender’s.
+
+## What we saw
+
+Cloudflare’s public scan records show at least 772 scans that touched the remote access gateway of the Hong Kong Monetary Authority (vdi.hkma.gov.hk and vdi1.hkma.gov.hk), and at least 204 that touched a Civil Engineering and Development Department system (celims.cedd.gov.hk). Cloudflare’s search returns at most 100 scans per day, and the busier HKMA host reached that cap on all four days. The real totals are higher.
+
+At least 340 of these scans carry the same markers. They share a numbered labelling style, and their scripts report back through a1iyun.icu, a domain that imitates Alibaba Cloud’s aliyun brand. We treat those 340 as one operator. We can’t attribute the rest.
+
+Activity ran between about 07:00 and 23:00 Hong Kong time. Nothing arrived between midnight and 07:00 on any of the four nights. Cloudflare’s records show no further scans of these hosts after 19 December 13:22 UTC, as of 21 December.
+
+## How the relay worked
+
+The sender submitted a link to the scanner. The link pointed at an echo service or a redirector, such as href.li, httpbun.com, r3dir.me or postman-echo.com, which returned a small web page written by the sender. When the scanner’s browser opened that page, a script inside it sent requests to the target. The script then reported each result by looking up a hostname under a1iyun.icu, with the result written into the hostname. The sender’s own name servers answered those lookups and logged them.
+
+Each scan carried a different script. A new version arrived every one to five minutes while the operator was active.
+
+## What it tried
+
+The HKMA gateway runs F5 BIG-IP Access Policy Manager. The scripts tried publicly known F5 weaknesses: reading files through the management interface, reaching the management API without logging in, and injecting commands into the logout page. On the CEDD system they tried to read server files and configuration, a known Laravel debug-page flaw, and exposed source code.
+
+## Did it work
+
+Not as far as the scan records show. Every HKMA attempt ended on the gateway’s standard logout or login page. Requests to the management API were redirected to that same logout page. None of the file-reading requests reached the CEDD server, because the browser blocked them before they left.
+
+The command-injection attempts asked the gateway to look up an a1iyun.icu name. If any had run, that lookup would have gone to the sender’s name servers, which we can’t see.
+
+## An AI working on a timer
+
+The evidence points to an AI coding tool running on a schedule.
+
+* It started like clockwork. On 17, 18 and 19 December the first scans arrived at 07:01:22, 07:01:21 and 07:01:24 Hong Kong time. On the first three days they stopped at about 23:00.
+* It could work through the night too. Against a technology company in mainland China, scans kept arriving between midnight and 06:00.
+* The code is machine-made. We decoded 234 of the operator’s scripts. Their label numbers rose from 105 to 2,292 in three days. 58 submissions came less than 20 seconds apart, almost always with a changed script. Nobody writes code that fast by hand.
+* The code reads like an AI’s. Each version reworked the one before it, and 55 were near-complete rewrites. The scripts run tidy experiments, with control requests labelled warm, selftest, ctl and base alongside the real attempts labelled expr, oob and ARMED.
+
+A skilled attacker with a template generator could produce some of this. Somebody probably chose the targets and set the hours, but we can’t tell how much they did after that.
+
+## Hong Kong was not the only target
+
+Scripts with the same labelling style and the same callback domain, a1iyun.icu, were also probing a technology company in mainland China. As in Hong Kong, the scan records show no sign that any attempt succeeded.
+
+We are not naming the company. We reported the activity to China’s national CERT (CNCERT/CC) on 21 December.
+
+## Indicators
+
+* a1iyun.icu, registered on 9 March 2026 through Alibaba Cloud. The subdomain hajimi.a1iyun.icu is delegated to ns1.a1iyun.icu and ns2.a1iyun.icu.
+
+  Update, 24 December 2026: We reported this domain to Alibaba Cloud. They asked for more evidence, so we sent them the scan records, and they've now told us the report is valid and that they will notify the party we reported. The domain was still active when we checked on 24 December.
+* oast.online callback hosts in some HKMA scans.
+* Relays: href.li, httpbun.com, is.gd, htmlpreview.github.io, html-preview.github.io, r3dir.me and the postman-echo.com redirect-to endpoint.
+
+## Timestamp proof
+
+Our evidence bundle holds the search results and scan lists behind this note. Its SHA-256 is `1060db3888f9f807b4d0cf7edf934376d35bf507cfe6f965aaccd84e53854539`. It is anchored in Bitcoin block 981060, mined on 21 December 2026 at 12:49 UTC. [Proof file](https://wildbots.dev/investigations/hk-scanner-relay/evidence-1221a.tar.ots)
+
+A second bundle covers the mainland China activity. Its SHA-256 is `2d92599443cb16c97c582572d7b45e446ae445e6b34a08d36345883126752122`. It is anchored in Bitcoin block 981112, mined on 21 December 2026 at 23:57 UTC. [Proof file](https://wildbots.dev/investigations/hk-scanner-relay/evidence-1221b.tar.ots)
+
+The bundles stay private. Researchers and journalists can request them at hello@wildbots.dev.
+
+Updated on 24 December 2026 after we checked more scans.
+
+[WildBots research note](https://wildbots.dev/investigations/hk-scanner-relay/)
