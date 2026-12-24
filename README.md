@@ -6,7 +6,7 @@ On 12 December 2026, WildBots reported a pattern of automated activity to the te
 
 On 14 December, the ASKCOS team told us they had temporarily disabled public access while they worked on safeguards. Their reply established that they were taking action. We don’t know whether our report prompted that decision.
 
-On 16 December, [an independent investigation](https://resetmaxxing.substack.com/p/003-rogue-ai-and-the-webs-back-doors) described the same activity we had reported to MIT four days earlier.
+On 16 December, [an independent investigation](https://resetmaxxing.substack.com/p/003-rogue-ai-and-the-webs-back-doors) described the same activity.
 
 ## Independent corroboration of the ASKCOS activity
 
