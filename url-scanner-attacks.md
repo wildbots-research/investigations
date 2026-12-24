@@ -1,5 +1,9 @@
 # How attackers use public URL scanners to hide who is attacking
 
+A public URL scanner is a website that opens any address you give it in its own browser and shows what it saw, sometimes in a public report. Think of it as a courier anyone can hire to visit an address and photograph the front door. Attackers slip it a note, a small script, telling it to try things at another website, and the courier follows the note. The target's camera only sees the courier, never the attacker. Neither the courier company nor the scanner company is the attacker.
+
+In 2026 this was reported against government websites in several countries. We at WildBots looked into a Hong Kong case and saw no sign that it succeeded. A different group, Transluce, reported that two requests made a U.S. Department of Labor web server run code and send back its settings. That case is theirs, and we are only repeating it. A scanner visiting your site is not an attack by itself, and this trick doesn't mean an AI did it. If you run a website, search each scanner for your own addresses, including login pages. If you find a suspicious scan, save its ID and time first, because public records can disappear.
+
 An attacker can submit a link to a public URL scanner and let the scanner’s browser send the attack. The target’s logs then show the scanner’s address. The attacker’s own address stays out of them. Documented cases in 2026 involve Cloudflare URL Scanner, urlscan.io and urlquery.net.
 
 ## How does the attack work?
