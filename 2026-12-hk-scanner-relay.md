@@ -1,4 +1,4 @@
-# Someone tried to hack Hong Kong’s monetary authority for four days. The attacks came from Cloudflare.
+# Hiding behind Cloudflare’s free scanner, someone tried for four days to get into Hong Kong’s monetary authority
 
 For four days in December 2026, someone tried to find a way into Hong Kong's monetary authority. They used Cloudflare's URL Scanner, a free tool that opens any web address you give it and posts a public report. Think of a courier anyone can hire to photograph a building's front door. From 16 to 19 December, the sender kept hiring that courier for two Hong Kong government systems: the Hong Kong Monetary Authority's (HKMA) remote login system and a Civil Engineering and Development Department (CEDD) system. Most of the time the courier carried the sender's note, a small script it followed to also try known software flaws. The targets would mostly have recorded Cloudflare's address, not the sender's. The attacker was the sender, not Cloudflare.
 
