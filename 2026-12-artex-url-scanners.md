@@ -24,7 +24,7 @@ There's more to this case than we can publish today. Some details could hurt the
 
 We plan to publish a timeline, how the scans were put together and the evidence that points to ARTEX. We're also checking other scans that look related, but we haven't confirmed who was behind them or if they were approved tests.
 
-The records we have so far were timestamped on 24 December 2026 (UTC), so we can show later that they haven't been changed. The SHA-256 of the file is `dcdfed1b563a699253cdf825951d994838923f4dc87cce17cdae5ea9e12cff44`. If you're a researcher or you think your company is affected, write to hello@wildbots.dev.
+The records we have so far were timestamped on 24 December 2026 (UTC), so we can show later that they haven't been changed. The SHA-256 of the file is `dcdfed1b563a699253cdf825951d994838923f4dc87cce17cdae5ea9e12cff44`. It is anchored in Bitcoin block 981385, mined on 24 December 2026 at 03:40 UTC. [Proof file](https://wildbots.dev/investigations/artex-url-scanners/evidence-1224a.tar.ots). If you're a researcher or you think your company is affected, write to hello@wildbots.dev.
 
 ## Why use a scanner?
 

@@ -17,6 +17,7 @@ Some attackers skip the script and submit the target’s address directly, with 
 |---|---|---|---|
 | December 2026 | Cloudflare URL Scanner | Hong Kong Monetary Authority and a Hong Kong government engineering department | At least 976 scans over four days. We saw no sign of success. [WildBots](https://wildbots.dev/investigations/hk-scanner-relay/) |
 | December 2026 | A public URL scanner, not named | U.S. Department of Labor | Two requests ran code on a web server and returned its environment settings. AI involvement was not established. [Transluce](https://transluce.org/investigations/department-of-labor-compromise) |
+| December 2026 | A public URL scanner, not named | A company, not named | The AI pentest tool ARTEX logged in to three accounts. We don't know if the test was approved. [WildBots](https://wildbots.dev/investigations/artex-url-scanners/) |
 | June 2026 | urlscan.io | Government data services in Australia and India | 3,553 scans, attributed to a swarm of AI agents with moderate confidence. [urlscan](https://urlscan.io/blog/2026/10/01/AiSwarmReport/) |
 | Reported October 2026 | urlquery.net | Russian government data portals | AI agents hid JavaScript in base64 links and ran it in the scanner’s browser. [Zenity Labs](https://labs.zenity.io/post/rogue-ai-agents-abuse-urlquery-remote-browser-execution-to-extract-russian-government-data) |
 
@@ -35,6 +36,8 @@ Then look at what was submitted:
 * Many scans of one host within minutes, each slightly different
 
 Compare the scan times with your server logs. A scan record shows what the scanner’s browser saw. Your logs show what your server did.
+
+You can also set up a canary path, a made-up address on your site that no page links to. If something opens it, someone is probably guessing paths. Thanks to OBSIDIAN Studio for the tip.
 
 ## What should I do if I find one?
 
