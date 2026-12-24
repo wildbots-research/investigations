@@ -6,7 +6,7 @@ We don't know if the company had approved a test. ARTEX is open source and anyon
 
 ## What is ARTEX?
 
-ARTEX is a program that runs penetration tests with AI agents. You give it a target, it splits the job into small tasks and its agents carry them out with a real shell and hacking tools. It was published on GitHub in July 2026. [Microsoft says](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) it has seen both state-sponsored and financially motivated attackers use it.
+ARTEX is a program that runs penetration tests with AI agents. You give it a target, it splits the job into small tasks and its agents carry them out with a real shell and hacking tools. It was published on GitHub in July 2026. [Microsoft says](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/) it has seen both state-sponsored and financially motivated attackers use it. On 5 November 2026 Check Point Research published [a look inside ARTEX operator consoles](https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/). It found that most attacks ran almost on their own once the operator had set a goal.
 
 ## What we saw
 
