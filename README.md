@@ -16,4 +16,10 @@ The ninth record is the interesting one. A reviewer looking only at our ASKCOS g
 
 These nine records describe activity within one case. They don’t tell us how many agents were involved, who operated them, or whether they acted autonomously.
 
+## How fast can our pipeline catch this?
+
+Our pipeline watches public scanners all day. It can flag activity like this on the same day the first scans appear.
+
+It has already flagged [a different case](https://wildbots.dev/investigations/artex-url-scanners/) by itself, about three hours after the first scan.
+
 [WildBots research note](https://wildbots.dev/investigations/mit-askcos/)
