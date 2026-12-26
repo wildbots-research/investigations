@@ -45,3 +45,5 @@ Open the [23 December filing](https://www.sec.gov/Archives/edgar/data/834237/000
 WildBots uses Claude, which Anthropic makes.
 
 [WildBots research note](https://wildbots.dev/investigations/blackrock-anthropics/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/blackrock-anthropics/](https://wildbots.dev/investigations/blackrock-anthropics/). It also lets your readers check the evidence for themselves.
