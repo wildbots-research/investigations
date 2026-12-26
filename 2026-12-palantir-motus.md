@@ -41,3 +41,5 @@ We searched for news coverage of these orders on 24 December and didn't find any
 - [Order 2, 693JJ427F00002N](https://www.usaspending.gov/award/CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732)
 
 [WildBots research note](https://wildbots.dev/investigations/palantir-motus/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/palantir-motus/](https://wildbots.dev/investigations/palantir-motus/). It also lets your readers check the evidence for themselves.
