@@ -46,3 +46,5 @@ We only checked Phishing Army reports, on one day. Some of these domains, includ
 We wrote to gTLD Trust Index three times on 23 and 24 December asking it to correct the wildbots.dev entry. We'll update this post if they reply or fix it.
 
 [WildBots research note](https://wildbots.dev/investigations/gtld-trust-index/) · [check_label.py](check_label.py)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/gtld-trust-index/](https://wildbots.dev/investigations/gtld-trust-index/). It also lets your readers check the evidence for themselves.
