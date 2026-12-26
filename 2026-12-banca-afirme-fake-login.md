@@ -4,7 +4,7 @@
 
 If you bank with Banca Afirme in Mexico, don't log in through a link someone sent you.
 
-In December 2026, someone made a link that opens Afirme's real online banking website, afirmeeninternet.com, with a fake login box on top. Once it opens, the address bar shows the bank's own address. The box isn't the bank's. If you typed your password and clicked the button, it would go to someone else.
+In December 2026, someone made a link that opens Afirme's real online banking website, afirmeeninternet.com, with a fake login box on top. Once it opens, the address bar shows the bank's own address. The box isn't the bank's. WildBots found it in a public record on 23 December. If you typed your password and clicked the button, it would go to someone else.
 
 The box said "AfirmeNet Personas" and "Datos de Acceso". It already had a contract number in it, mostly hidden, and asked for the password.
 
@@ -40,3 +40,5 @@ Netcraft reported [a very similar case at an Italian bank in January 2008](https
 - If you work at Afirme, write to report@wildbots.dev. We'll send you everything we have.
 
 [WildBots research note](https://wildbots.dev/investigations/banca-afirme-fake-login/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/banca-afirme-fake-login/](https://wildbots.dev/investigations/banca-afirme-fake-login/). It also lets your readers check the evidence for themselves.
