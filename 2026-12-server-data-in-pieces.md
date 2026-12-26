@@ -2,7 +2,7 @@
 
 Somewhere, two Windows servers have given away their names, their Windows version and the start of a settings file. Two more servers ran a command for someone and sent back the answer.
 
-None of it left as a normal file. It was cut into small pieces and hidden inside internet names, the kind a computer looks up before it opens a website. Those names ended up in a public record, and we put the pieces back together.
+None of it left as a normal file. It was cut into small pieces and hidden inside internet names, the kind a computer looks up before it opens a website. Those names ended up in a public record, and WildBots put the pieces back together.
 
 ## Timeline
 
@@ -32,3 +32,5 @@ We aren't publishing the server names. Check your DNS logs for early December, u
 Look for lots of long, random-looking names under one outside domain. If you find them, write to report@wildbots.dev and tell us how your server names start. We'll check if they match.
 
 [WildBots research note](https://wildbots.dev/investigations/server-data-in-pieces/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/server-data-in-pieces/](https://wildbots.dev/investigations/server-data-in-pieces/). It also lets your readers check the evidence for themselves.
