@@ -54,3 +54,5 @@ If you are unsure what you are looking at, [send us the hostname or scan ID](htt
 No. People and ordinary scripts can use the same route. Signs that point towards AI include scripts that change within seconds, numbered task labels and new code that responds to the last result. None of them proves it alone.
 
 [WildBots guide](https://wildbots.dev/url-scanner-attacks/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/url-scanner-attacks/](https://wildbots.dev/url-scanner-attacks/). It also lets your readers check the evidence for themselves.
