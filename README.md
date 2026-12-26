@@ -29,3 +29,5 @@ Our pipeline watches public scanners all day. It can flag activity like this on 
 It has already flagged [a different case](https://wildbots.dev/investigations/artex-url-scanners/) by itself, about three hours after the first scan.
 
 [WildBots research note](https://wildbots.dev/investigations/mit-askcos/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/mit-askcos/](https://wildbots.dev/investigations/mit-askcos/). It also lets your readers check the evidence for themselves.
