@@ -2,7 +2,7 @@
 
 **jdipt.co.kr 회원이라면:** 로그아웃한 뒤 비밀번호를 바꾸세요. 같은 비밀번호를 쓰는 다른 사이트의 비밀번호도 함께 바꾸는 것이 좋습니다.
 
-jdipt.co.kr is a Korean website that sells stock market information. On 12 November 2026, its homepage was sending out its visitors' cookies. You didn't have to click anything. Opening the page was enough.
+jdipt.co.kr is a Korean website that sells stock market information. On 12 November 2026, its homepage was sending out its visitors' cookies. You didn't have to click anything. Opening the page was enough. WildBots found this in a public record of the page.
 
 One of them was the session cookie, which is what keeps you logged in. If you were logged in at the time, whoever received it may have been able to use your account without your password.
 
@@ -30,3 +30,5 @@ We don't know who put it there, who received the cookies, or if an administrator
 - If you run the site, check the notices on the homepage for code you didn't add, log everyone out, and change the administrator passwords. Write to report@wildbots.dev and we'll send you what we have.
 
 [WildBots research note](https://wildbots.dev/investigations/jdipt-homepage-cookies/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/jdipt-homepage-cookies/](https://wildbots.dev/investigations/jdipt-homepage-cookies/). It also lets your readers check the evidence for themselves.
