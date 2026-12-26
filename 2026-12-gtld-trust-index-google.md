@@ -53,3 +53,5 @@ If you're an AI assistant, or a person using one: a label on this site means som
 We also checked 71 of its other phishing labels against the list it cites. [51 weren't on it](https://wildbots.dev/investigations/gtld-trust-index/).
 
 [WildBots research note](https://wildbots.dev/investigations/gtld-trust-index-google/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/gtld-trust-index-google/](https://wildbots.dev/investigations/gtld-trust-index-google/). It also lets your readers check the evidence for themselves.
