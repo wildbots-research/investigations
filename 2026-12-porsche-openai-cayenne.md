@@ -40,3 +40,5 @@ Three out of four. OpenAI's trademark papers trace those three names back to Feb
 We only checked for objections in the EU.
 
 [WildBots research note](https://wildbots.dev/investigations/porsche-openai-cayenne/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/porsche-openai-cayenne/](https://wildbots.dev/investigations/porsche-openai-cayenne/). It also lets your readers check the evidence for themselves.
