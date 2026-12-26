@@ -2,7 +2,7 @@
 
 **Clientes da Cobasi:** entre junho e setembro de 2026, a página inicial da Cobasi tinha um código escondido que tentava enviar os cookies dos visitantes para fora. O código não está mais lá. Se você usou sua conta no site nesse período, por precaução, saia da conta em todos os aparelhos e entre de novo.
 
-Cobasi is one of Brazil's biggest pet-shop chains. From at least 10 June to 5 September 2026, its homepage had hidden code that tried to send visitors' cookies to an outside inbox. In the records we have, opening the page was enough to set it off. The code is gone now.
+Cobasi is one of Brazil's biggest pet-shop chains. From at least 10 June to 5 September 2026, its homepage had hidden code that tried to send visitors' cookies to an outside inbox. In the records we have, opening the page was enough to set it off. WildBots found it in public scan records. The code is gone now.
 
 The code was hidden inside the notice bar at the top of the page, the one that said "Retire na loja e ganhe +5% OFF". It was an invisible image. When the page loaded, it collected the cookies your browser could read for the site, along with the page address and the time, and tried to send them to a free web service that anyone can use to collect data.
 
@@ -36,3 +36,5 @@ We only have records of the homepage that happened to include this code, so it m
 - **If you run the site:** search the notice-bar content and templates in your CMS for code you didn't add, check who can edit it, and end active sessions. Write to report@wildbots.dev and we'll send you the scan records.
 
 [WildBots research note](https://wildbots.dev/investigations/cobasi-homepage-banner-cookies/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/cobasi-homepage-banner-cookies/](https://wildbots.dev/investigations/cobasi-homepage-banner-cookies/). It also lets your readers check the evidence for themselves.
