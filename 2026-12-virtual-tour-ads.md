@@ -10,7 +10,7 @@ Nothing we saw suggests the universities agreed to any of this.
 
 ## How many sites?
 
-We went through the public scan records we had collected, dated January to mid-November 2026. We were looking for virtual tour links that had been tampered with.
+WildBots went through the public scan records it had collected, dated January to mid-November 2026. We were looking for virtual tour links that had been tampered with.
 
 - Someone had tried this on 47 websites.
 - On 29, it worked at least once. The page loaded something from outside or sent the visitor to another site.
@@ -51,3 +51,5 @@ We've started telling them. The first ten notices have gone out.
 Not sure if your site is in our records? Write to report@wildbots.dev and we'll look.
 
 [WildBots research note](https://wildbots.dev/investigations/virtual-tour-ads/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/virtual-tour-ads/](https://wildbots.dev/investigations/virtual-tour-ads/). It also lets your readers check the evidence for themselves.
