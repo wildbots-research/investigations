@@ -65,3 +65,5 @@ The bundles stay private. Researchers and journalists can request them at hello@
 Updated on 24 December 2026 after we checked more scans. We also corrected the section about the company in mainland China. An earlier version made the link to the Hong Kong scans sound stronger than our evidence.
 
 [WildBots research note](https://wildbots.dev/investigations/hk-scanner-relay/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/hk-scanner-relay/](https://wildbots.dev/investigations/hk-scanner-relay/). It also lets your readers check the evidence for themselves.
