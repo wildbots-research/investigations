@@ -2,7 +2,7 @@
 
 A URL scanner is a public website that opens any link a stranger gives it. It visits from its own address and saves what it saw for the sender. Think of a scanner as a courier anyone can hire to visit an address and bring back a photo.
 
-In December 2026 we found someone using one against a company, with ARTEX, an AI hacking tool anyone can run. First the courier was sent to the company's websites, including test sites customers never see. Then the courier was given logins to try at the door. These were links that logged the scanner in to the company's site. Those logins worked for three different accounts. Next it was sent to get more account data. The company's site refused every one of those requests we could read, but the scanner's public records are incomplete, so we can't say nothing more got out.
+In December 2026, WildBots found someone using one against a company, with ARTEX, an AI hacking tool anyone can run. First the courier was sent to the company's websites, including test sites customers never see. Then the courier was given logins to try at the door. These were links that logged the scanner in to the company's site. Those logins worked for three different accounts. Next it was sent to get more account data. The company's site refused every one of those requests we could read, but the scanner's public records are incomplete, so we can't say nothing more got out.
 
 The scanner just did what it was sent to do, so the company's logs would show the scanner, not the person running ARTEX. Testers can use ARTEX with permission, and we don't know if this company approved a test. We've contacted it and we're not naming it.
 
@@ -60,3 +60,5 @@ Don't decide it's safe because a request has "QA" or "test" written in it. Anyon
 We have a longer guide on [how attackers use public URL scanners](https://wildbots.dev/url-scanner-attacks/). If you find a scan of your site that you can't explain, you can [send it to us](https://wildbots.dev/report/) and there's no charge.
 
 [WildBots note](https://wildbots.dev/investigations/artex-url-scanners/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/artex-url-scanners/](https://wildbots.dev/investigations/artex-url-scanners/). It also lets your readers check the evidence for themselves.
