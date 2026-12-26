@@ -46,3 +46,5 @@ So we'd like to know: what did the agency just buy for $28.8 million?
 - [The second](https://www.usaspending.gov/award/CONT_AWD_70SBUR26F00000026_7003_47QTCA24D004L_4732) and [the third](https://www.usaspending.gov/award/CONT_AWD_70SBUR26F00000055_7003_47QTCA24D004L_4732)
 
 [WildBots research note](https://wildbots.dev/investigations/palantir-uscis/)
+
+**Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/palantir-uscis/](https://wildbots.dev/investigations/palantir-uscis/). It also lets your readers check the evidence for themselves.
