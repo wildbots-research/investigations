@@ -48,3 +48,5 @@ We wrote to gTLD Trust Index three times on 23 and 24 December asking it to corr
 [WildBots research note](https://wildbots.dev/investigations/gtld-trust-index/) · [check_label.py](check_label.py)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/gtld-trust-index/](https://wildbots.dev/investigations/gtld-trust-index/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=gtld-trust-index&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
