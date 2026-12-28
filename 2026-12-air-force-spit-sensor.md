@@ -66,3 +66,5 @@ How we counted: we downloaded every Air Force contract record dated 1 October 20
 [WildBots research note](https://wildbots.dev/investigations/air-force-spit-sensor/)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/air-force-spit-sensor/](https://wildbots.dev/investigations/air-force-spit-sensor/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=air-force-spit-sensor&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
