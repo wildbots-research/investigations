@@ -43,3 +43,5 @@ We searched for news coverage of these orders on 24 December and didn't find any
 [WildBots research note](https://wildbots.dev/investigations/palantir-motus/)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/palantir-motus/](https://wildbots.dev/investigations/palantir-motus/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=palantir-motus&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
