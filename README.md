@@ -31,3 +31,5 @@ It has already flagged [a different case](https://wildbots.dev/investigations/ar
 [WildBots research note](https://wildbots.dev/investigations/mit-askcos/)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/mit-askcos/](https://wildbots.dev/investigations/mit-askcos/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=mit-askcos&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
