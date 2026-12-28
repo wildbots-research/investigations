@@ -38,3 +38,5 @@ We only have records of the homepage that happened to include this code, so it m
 [WildBots research note](https://wildbots.dev/investigations/cobasi-homepage-banner-cookies/)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/cobasi-homepage-banner-cookies/](https://wildbots.dev/investigations/cobasi-homepage-banner-cookies/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=cobasi-homepage-banner-cookies&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
