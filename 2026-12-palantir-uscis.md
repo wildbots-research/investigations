@@ -48,3 +48,5 @@ So we'd like to know: what did the agency just buy for $28.8 million?
 [WildBots research note](https://wildbots.dev/investigations/palantir-uscis/)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/palantir-uscis/](https://wildbots.dev/investigations/palantir-uscis/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=palantir-uscis&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
