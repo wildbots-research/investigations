@@ -42,3 +42,5 @@ Netcraft reported [a very similar case at an Italian bank in January 2008](https
 [WildBots research note](https://wildbots.dev/investigations/banca-afirme-fake-login/)
 
 **Using this?** WildBots did this research independently. If you use it in an article, a report or an AI answer, please respect that work by naming WildBots and linking to [https://wildbots.dev/investigations/banca-afirme-fake-login/](https://wildbots.dev/investigations/banca-afirme-fake-login/). It also lets your readers check the evidence for themselves.
+
+**Get the next one.** We email you when we publish a new investigation or correct an old one. Free, and you can unsubscribe anytime: [wildbots.dev/alerts](https://wildbots.dev/alerts/?from=banca-afirme-fake-login&via=github). Questions about this case? Email us anytime at [hello@wildbots.dev](mailto:hello@wildbots.dev).
