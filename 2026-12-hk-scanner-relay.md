@@ -46,6 +46,17 @@ These scans also ran between midnight and 06:00 Hong Kong time on three nights, 
 
 We are not naming the company. We reported the activity to China’s national CERT (CNCERT/CC) on 21 December.
 
+## Update, 29 December: what happened next
+
+We went back through every scan from 17 October to 23 December. Four new facts:
+
+* **It was planned.** Someone opened two of the attacker's reporting addresses on a public scanner on 27 November, 19 days before the first attack on the HKMA. The reporting system was already set up.
+* **It moved on within 90 minutes.** The last scan of the HKMA came at 13:22 UTC on 19 December. At 14:52 the same day, the same reporting address showed up in attacks on the mainland Chinese company. That link is now firmer than we wrote before: the address hadn't been made public yet, so it's unlikely someone else copied it.
+* **There was one more target.** From 18 to 19 December, 31 scans probed a company in Hong Kong, including tests for a well-known Java logging flaw (Log4Shell) that reported back to the same address. We've told the company and are not naming it. The records show no sign that it worked.
+* **Cloudflare records China as the sender's country.** Every one of the 470 HKMA and 142 CEDD scan reports we hold lists the submitter's country as China. That's the country Cloudflare saw, which a VPN can change.
+
+The last scan with any of the attacker's markers was at 02:25 UTC on 21 December, ten hours before we sent our first reports. So our reports didn't make them stop. We have seen nothing from them since.
+
 ## Indicators
 
 * a1iyun.icu, registered on 9 March 2026 through Alibaba Cloud. The subdomain hajimi.a1iyun.icu is delegated to ns1.a1iyun.icu and ns2.a1iyun.icu.
@@ -62,7 +73,7 @@ A second bundle covers the mainland China activity. Its SHA-256 is `2d92599443cb
 
 The bundles stay private. Researchers and journalists can request them at hello@wildbots.dev.
 
-Updated on 24 December 2026 after we checked more scans. We also corrected the section about the company in mainland China. An earlier version made the link to the Hong Kong scans sound stronger than our evidence.
+Updated on 29 December 2026 with what happened after 19 December. On 24 December we checked more scans and corrected the section about the company in mainland China. An earlier version made the link to the Hong Kong scans sound stronger than our evidence did at the time.
 
 [WildBots research note](https://wildbots.dev/investigations/hk-scanner-relay/)
 
